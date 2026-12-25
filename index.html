@@ -1,700 +1,91 @@
 <!DOCTYPE html>
-<html lang="pt-BR" class="scroll-smooth">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Guia Definitivo: Cozinha Vegana & Vegetariana Descomplicada + Curso em Vídeo</title>
-    <meta name="description" content="Aprenda a preparar refeições veganas e vegetarianas deliciosas, nutritivas e econômicas. Curso em vídeo passo a passo + Apostilas + Bônus Exclusivos por apenas R$ 27,00.">
-
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-
-    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    colors: {
-                        forest: '#1B4332',
-                        leaf: '#2D6A4F',
-                        leafLight: '#40916C',
-                        sage: '#D8F3DC',
-                        amberWarm: '#D4A373',
-                        gold: '#E9C46A',
-                        cream: '#FAF9F6',
-                        ink: '#1F2937'
-                    },
-                    fontFamily: {
-                        serif: ['"Playfair Display"', 'Georgia', 'serif'],
-                        sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif']
-                    }
-                }
-            }
-        }
-    </script>
-
-    <style>
-        /* Custom animations & polish */
-        @keyframes pulse-soft {
-            0%, 100% { transform: scale(1); box-shadow: 0 10px 25px -5px rgba(233, 196, 106, 0.45); }
-            50% { transform: scale(1.025); box-shadow: 0 18px 35px -5px rgba(233, 196, 106, 0.65); }
-        }
-        .btn-cta-pulse {
-            animation: pulse-soft 2.6s infinite ease-in-out;
-        }
-        .hero-pattern {
-            background-color: #1B4332;
-            background-image: radial-gradient(rgba(233, 196, 106, 0.12) 1px, transparent 1px);
-            background-size: 28px 28px;
-        }
-        /* Smooth FAQ accordion */
-        .faq-content {
-            max-height: 0;
-            overflow: hidden;
-            transition: max-height 0.35s ease, opacity 0.35s ease;
-            opacity: 0;
-        }
-        .faq-item.active .faq-content {
-            max-height: 300px;
-            opacity: 1;
-        }
-        .faq-item.active .faq-icon {
-            transform: rotate(180deg);
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cozinha Vegana & Vegetariana Descomplicada — +100 Receitas</title>
+<meta name="description" content="Curso em vídeo e apostilas com mais de 100 receitas veganas e vegetarianas práticas, substituições, lista de compras e bônus. Sem promessa milagrosa.">
+<style>
+:root{--dark:#14532D;--mid:#166534;--acc:#16A34A;--lime:#BBF7D0;--cream:#F7FEE7;--ink:#1F2937;--muted:#5B6B62;--soft:#ECFDF5}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--cream);line-height:1.6}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(160deg,var(--dark),var(--mid));color:#fff;padding:56px 0 48px;text-align:center}
+.kicker{color:var(--lime);font-weight:700;letter-spacing:2px;font-size:.8rem;text-transform:uppercase}
+h1{font-size:2.4rem;line-height:1.15;margin:14px 0}
+.sub{color:#E6F2EA;font-size:1.12rem;max-width:660px;margin:0 auto}
+.badges{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.badge{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:6px 14px;border-radius:999px;font-size:.88rem}
+section{padding:44px 0}
+h2{color:var(--dark);font-size:1.7rem;margin-bottom:16px;line-height:1.25}
+h3{color:var(--mid);margin:18px 0 6px}
+p{margin-bottom:12px}
+ul{margin:0 0 14px 20px}
+li{margin-bottom:7px}
+.card{background:#fff;border-radius:16px;padding:28px;box-shadow:0 8px 30px rgba(0,0,0,.08)}
+.price{font-size:2.6rem;font-weight:800;color:var(--dark)}
+.old{text-decoration:line-through;color:var(--muted)}
+.cta{display:inline-block;background:var(--acc);color:#fff;font-weight:800;font-size:1.1rem;padding:16px 34px;border-radius:999px;text-decoration:none;margin:14px 0;box-shadow:0 8px 20px rgba(0,0,0,.18)}
+.cta:hover{filter:brightness(1.07)}
+.small{font-size:.88rem;color:var(--muted)}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media(max-width:640px){.grid{grid-template-columns:1fr}h1{font-size:1.9rem}}
+.faq details{background:#fff;border-radius:12px;padding:16px 20px;margin-bottom:10px}
+.faq summary{font-weight:700;cursor:pointer;color:var(--dark)}
+footer{background:var(--dark);color:#CBD5E1;padding:32px 0;font-size:.85rem;text-align:center}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--dark);padding:10px;text-align:center;display:none}
+.bar a{color:#fff;font-weight:800;text-decoration:none}
+@media(max-width:640px){.bar{display:block}body{padding-bottom:56px}}
+</style>
 </head>
-<body class="bg-cream text-ink font-sans antialiased overflow-x-hidden">
+<body>
+<header><div class="wrap">
+<div class="kicker">Diversos Vegano</div>
+<h1>Mais de 100 receitas veganas práticas para o seu dia a dia</h1>
+<p class="sub">Curso em vídeo + apostilas com receitas, substituições e planejamento semanal para comer bem sem carne, ovo e leite — com ingredientes comuns e sabor de verdade.</p>
+<div class="badges"><span class="badge">+100 receitas</span><span class="badge">Videoaulas + apostilas</span><span class="badge">Bônus incluídos</span><span class="badge">Garantia de 7 dias</span></div>
+<a class="cta" href="https://pay.hotmart.com/D86466018I">Quero as receitas agora →</a>
+<p class="small" style="color:#D9EADF">Pagamento seguro pela Hotmart · Pix, cartão ou boleto · Acesso imediato após a confirmação</p>
+</div></header>
 
-    <!-- ========================================== -->
-    <!-- 1. TOP BAR DE URGÊNCIA                     -->
-    <!-- ========================================== -->
-    <div class="bg-gradient-to-r from-[#122e22] via-forest to-[#122e22] text-gold border-b border-gold/30 py-2.5 px-4 text-center">
-        <p class="text-xs sm:text-sm font-bold tracking-wide flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
-            <span><i class="fa-solid fa-bolt text-gold mr-1"></i> OFERTA ESPECIAL POR TEMPO LIMITADO</span>
-            <span class="hidden sm:inline text-white/40">•</span>
-            <span class="text-white">ACESSO IMEDIATO POR E-MAIL</span>
-            <span class="hidden sm:inline text-white/40">•</span>
-            <span class="bg-gold text-forest px-2.5 py-0.5 rounded-full text-xs font-extrabold">APENAS R$ 27,00</span>
-        </p>
-    </div>
+<section><div class="wrap">
+<h2>Comer sem carne, sem complicação e sem prato sem graça</h2>
+<p>Você não precisa virar chef nem gastar uma fortuna em ingredientes exóticos. O <strong>Cozinha Vegana &amp; Vegetariana Descomplicada</strong> reúne curso em vídeo e apostilas com <strong>mais de 100 receitas</strong> práticas para o dia a dia: café da manhã, almoço, jantar, lanches, doces, queijos e leites vegetais caseiros.</p>
+<div class="grid">
+<div class="card"><h3>O que você recebe</h3><ul>
+<li>Mais de 100 receitas veganas e vegetarianas passo a passo</li>
+<li>Videoaulas para ver o preparo sem dúvida</li>
+<li>Apostilas em PDF para consultar na cozinha</li>
+<li>Guia de substituições: troque ingredientes sem perder o sabor</li>
+<li>Lista de compras e ideias de planejamento semanal</li>
+</ul></div>
+<div class="card"><h3>Bônus incluídos</h3><ul>
+<li><strong>Checklist da Proteína Vegetal</strong> — fontes, combinações e substituições</li>
+<li><strong>Planner de Marmitas Veganas</strong> — monte a semana em uma tarde</li>
+<li>Acesso imediato após a confirmação do pagamento</li>
+<li>Garantia incondicional de 7 dias pela Hotmart</li>
+</ul></div>
+</div>
+<h3>Para quem é</h3>
+<ul>
+<li>Quem quer reduzir ou tirar a carne do prato sem ficar sem ideia do que cozinhar</li>
+<li>Quem acha que comida vegana é cara ou sem proteína e quer ver o contrário na prática</li>
+<li>Quem precisa de marmita e cardápio semanal para não cair sempre no mesmo prato</li>
+</ul>
+<h3>Transparência</h3>
+<p>Sem promessa milagrosa: nenhuma receita garante emagrecimento, cura ou resultado de saúde. É comida de verdade, bem temperada, com organização para caber na sua rotina e no seu bolso. Quem segue alimentação vegana deve conversar com profissional de saúde sobre vitamina B12 e outros nutrientes.</p>
+<div class="card"><h3>Quer o cardápio pronto da semana?</h3>
+<p>No checkout você pode adicionar o <strong>Cardápio Vegano 7 Dias + Lista de Compras</strong> por apenas <strong>R$ 9,90</strong>: sete dias de refeições montadas, lista de compras e preparo em lote em 1 hora.</p></div>
+</div></section>
 
-    <!-- ========================================== -->
-    <!-- 2. HERO SECTION (DOBRA PRINCIPAL)          -->
-    <!-- ========================================== -->
-    <header class="hero-pattern text-white relative overflow-hidden">
-        <!-- Ambient glow -->
-        <div class="absolute -top-24 -right-24 w-96 h-96 bg-leafLight/25 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="absolute -bottom-24 -left-24 w-96 h-96 bg-gold/15 rounded-full blur-3xl pointer-events-none"></div>
-
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-16 lg:py-20 relative z-10">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
-                
-                <!-- Left Copy Column -->
-                <div class="lg:col-span-7 text-center lg:text-left">
-                    <!-- Badge -->
-                    <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-gold/40 text-gold px-4 py-1.5 rounded-full text-xs sm:text-sm font-semibold mb-6">
-                        <i class="fa-solid fa-circle-play"></i>
-                        <span>Método Completo em Vídeo + Apostilas + Bônus Exclusivos</span>
-                    </div>
-
-                    <!-- Headline -->
-                    <h1 class="font-serif text-3xl sm:text-4xl lg:text-5xl font-bold leading-tight text-white mb-6">
-                        Descubra Como Preparar Refeições <span class="text-gold italic">Veganas e Vegetarianas</span> Incríveis, Nutritivas e Econômicas — Mesmo Começando do Zero
-                    </h1>
-
-                    <!-- Subheadline -->
-                    <p class="text-base sm:text-lg text-gray-200 leading-relaxed mb-8 max-w-2xl mx-auto lg:mx-0">
-                        Acesso imediato ao <strong>Curso Alimentação Vegana em Vídeos Passo a Passo</strong> + <strong>Apostilas Práticas</strong> com +100 receitas e <strong>Brindes Exclusivos</strong> direto no seu e-mail.
-                    </p>
-
-                    <!-- Price Callout Mobile/Desktop -->
-                    <div class="bg-white/10 backdrop-blur-md border border-white/15 rounded-2xl p-4 sm:p-5 inline-flex flex-col sm:flex-row items-center gap-3 sm:gap-5 mb-8">
-                        <div class="text-center sm:text-left">
-                            <p class="text-xs uppercase tracking-wider text-gray-300 font-medium">De <span class="line-through text-red-300">R$ 97,00</span> por apenas:</p>
-                            <div class="flex items-baseline justify-center sm:justify-start gap-1">
-                                <span class="text-xl font-bold text-gold">R$</span>
-                                <span class="text-4xl sm:text-5xl font-extrabold text-white tracking-tight">27,00</span>
-                            </div>
-                        </div>
-                        <div class="hidden sm:block w-px h-12 bg-white/20"></div>
-                        <div class="text-xs sm:text-sm text-gray-200 text-center sm:text-left space-y-1">
-                            <p><i class="fa-solid fa-check text-gold mr-1.5"></i> <strong>Pagamento único</strong> (sem mensalidade)</p>
-                            <p><i class="fa-solid fa-check text-gold mr-1.5"></i> Acesso vitalício enviado por e-mail</p>
-                        </div>
-                    </div>
-
-                    <!-- Primary CTA Button -->
-                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                        <a href="https://pay.hotmart.com/D86466018I" target="_blank" rel="noopener noreferrer"
-                           class="btn-cta-pulse w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-gold via-[#f2cf78] to-amberWarm text-forest font-extrabold text-base sm:text-lg px-8 py-4 rounded-2xl shadow-xl hover:brightness-105 transition-all duration-300">
-                            <span>QUERO GARANTIR MEU ACESSO AGORA</span>
-                            <i class="fa-solid fa-arrow-right"></i>
-                        </a>
-                    </div>
-
-                    <!-- Micro-badges -->
-                    <div class="mt-6 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-gray-300 font-medium">
-                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-lock text-gold"></i> Compra Segura Hotmart</span>
-                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-envelope-circle-check text-gold"></i> Acesso Imediato via E-mail</span>
-                        <span class="flex items-center gap-1.5"><i class="fa-solid fa-shield-halved text-gold"></i> 7 Dias de Garantia</span>
-                    </div>
-                </div>
-
-                <!-- Right Mockup / Image Column -->
-                <div class="lg:col-span-5">
-                    <div class="relative mx-auto max-w-md lg:max-w-none">
-                        <!-- Main Product Card Image -->
-                        <div class="bg-white/10 backdrop-blur-md p-3 rounded-3xl border border-gold/30 shadow-2xl transform lg:rotate-1 hover:rotate-0 transition duration-500">
-                            <div class="relative rounded-2xl overflow-hidden aspect-[4/3]">
-                                <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=900&q=80"
-                                     alt="Prato vegano colorido, saudável e apetitoso"
-                                     onerror="this.src='https://placehold.co/800x600/2D6A4F/E9C46A?text=Cozinha+Vegana+Descomplicada'"
-                                     class="w-full h-full object-cover">
-                                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent"></div>
-                                <div class="absolute bottom-4 left-4 right-4 text-white">
-                                    <span class="inline-block bg-gold text-forest text-[11px] font-extrabold uppercase tracking-wider px-2.5 py-1 rounded-md mb-1.5">Guia + Curso em Vídeo</span>
-                                    <p class="font-serif text-xl font-bold leading-snug">Cozinha Vegana & Vegetariana Descomplicada</p>
-                                </div>
-                            </div>
-
-                            <!-- Mini Included Bar -->
-                            <div class="grid grid-cols-3 gap-2 mt-3 text-center">
-                                <div class="bg-forest/80 rounded-xl py-2.5 px-2 border border-white/10">
-                                    <i class="fa-solid fa-video text-gold text-base mb-1"></i>
-                                    <p class="text-[11px] font-semibold text-white leading-tight">Vídeo-Aulas Passo a Passo</p>
-                                </div>
-                                <div class="bg-forest/80 rounded-xl py-2.5 px-2 border border-white/10">
-                                    <i class="fa-solid fa-book-open text-gold text-base mb-1"></i>
-                                    <p class="text-[11px] font-semibold text-white leading-tight">+100 Receitas em Apostila</p>
-                                </div>
-                                <div class="bg-forest/80 rounded-xl py-2.5 px-2 border border-white/10">
-                                    <i class="fa-solid fa-gift text-gold text-base mb-1"></i>
-                                    <p class="text-[11px] font-semibold text-white leading-tight">3 Brindes + Licença PLR</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <!-- Floating Seal -->
-                        <div class="hidden sm:flex flex-col items-center justify-center w-24 h-24 rounded-full bg-gradient-to-br from-gold to-amberWarm text-forest shadow-2xl border-4 border-forest absolute -top-5 -right-5 rotate-12">
-                            <span class="text-[10px] font-bold uppercase tracking-wider leading-none">Apenas</span>
-                            <span class="text-xl font-extrabold leading-tight">R$ 27</span>
-                            <span class="text-[9px] font-bold uppercase leading-none">Único</span>
-                        </div>
-                    </div>
-                </div>
-
-            </div>
-        </div>
-    </header>
-
-    <!-- ========================================== -->
-    <!-- 3. QUEBRA DE OBJEÇÕES / IDENTIFICAÇÃO      -->
-    <!-- ========================================== -->
-    <section class="py-16 sm:py-20 bg-cream">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-leaf font-bold text-xs uppercase tracking-widest">Chega de mitos</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2 mb-4">
-                    Você ainda acha que comida sem carne é...
-                </h2>
-                <p class="text-gray-600 text-base sm:text-lg">
-                    Esqueça tudo o que te falaram! Nosso método foi desenvolvido para provar que a alimentação vegana e vegetariana cabe no seu bolso, na sua rotina e conquista qualquer paladar.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-                <!-- Card 1 -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-sage text-forest flex items-center justify-center text-2xl mb-5">
-                        <i class="fa-solid fa-utensils"></i>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-forest mb-3">Sem graça?</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        Nada de viver só de alface e tomate! Você vai aprender temperos naturais, molhos cremosos, hambúrgueres suculentos e sobremesas que deixam até quem come carne com água na boca.
-                    </p>
-                </div>
-
-                <!-- Card 2 -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-gold/25 text-forest flex items-center justify-center text-2xl mb-5">
-                        <i class="fa-solid fa-piggy-bank"></i>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-forest mb-3">Cara demais?</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        Esqueça ingredientes importados ou difíceis de achar. Todas as receitas usam alimentos simples, baratos e nutritivos que você encontra em qualquer feira ou supermercado do bairro.
-                    </p>
-                </div>
-
-                <!-- Card 3 -->
-                <div class="bg-white rounded-3xl p-7 shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1 transition duration-300">
-                    <div class="w-14 h-14 rounded-2xl bg-sage text-forest flex items-center justify-center text-2xl mb-5">
-                        <i class="fa-solid fa-clock"></i>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-forest mb-3">Difícil de fazer?</h3>
-                    <p class="text-gray-600 leading-relaxed">
-                        Com as <strong>vídeo-aulas passo a passo</strong>, você acompanha cada preparo sem erro, mesmo que nunca tenha cozinhado antes. Pratos rápidos e práticos para o dia a dia corrido.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 4. O QUE VOCÊ VAI RECEBER (CONTEÚDO)       -->
-    <!-- ========================================== -->
-    <section class="py-16 sm:py-20 bg-white border-y border-gray-100">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-leaf font-bold text-xs uppercase tracking-widest">Acesso Completo</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2 mb-4">
-                    Tudo o que você vai receber ao entrar hoje
-                </h2>
-                <p class="text-gray-600 text-base sm:text-lg">
-                    Um pacote completo que une teoria prática, receitas ilustradas e aulas em vídeo para transformar sua alimentação de vez.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Item 1 -->
-                <div class="bg-cream rounded-3xl p-8 border border-gray-200/70 flex flex-col">
-                    <div class="w-14 h-14 rounded-2xl bg-forest text-gold flex items-center justify-center text-2xl mb-6 shadow-md">
-                        <i class="fa-solid fa-circle-play"></i>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-forest mb-3">Curso em Vídeos Passo a Passo</h3>
-                    <p class="text-gray-600 leading-relaxed flex-grow">
-                        Aulas práticas e diretas ao ponto sobre alimentação vegana. Assista quando e onde quiser pelo celular, tablet ou computador — no seu próprio ritmo.
-                    </p>
-                    <div class="mt-6 pt-4 border-t border-gray-200 text-sm font-semibold text-leaf flex items-center gap-2">
-                        <i class="fa-solid fa-check-circle"></i> Fácil de acompanhar
-                    </div>
-                </div>
-
-                <!-- Item 2 -->
-                <div class="bg-cream rounded-3xl p-8 border border-gray-200/70 flex flex-col">
-                    <div class="w-14 h-14 rounded-2xl bg-leaf text-white flex items-center justify-center text-2xl mb-6 shadow-md">
-                        <i class="fa-solid fa-book-open-reader"></i>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-forest mb-3">Apostilas Digitais Completas</h3>
-                    <p class="text-gray-600 leading-relaxed flex-grow">
-                        Guia prático com <strong>+100 receitas deliciosas</strong> organizadas do café da manhã ao jantar, incluindo lanches rápidos, pratos principais, molhos e sobremesas sem culpa.
-                    </p>
-                    <div class="mt-6 pt-4 border-t border-gray-200 text-sm font-semibold text-leaf flex items-center gap-2">
-                        <i class="fa-solid fa-check-circle"></i> Prontas para consultar ou imprimir
-                    </div>
-                </div>
-
-                <!-- Item 3 -->
-                <div class="bg-cream rounded-3xl p-8 border border-gray-200/70 flex flex-col">
-                    <div class="w-14 h-14 rounded-2xl bg-amberWarm text-forest flex items-center justify-center text-2xl mb-6 shadow-md">
-                        <i class="fa-solid fa-envelope-open-text"></i>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-forest mb-3">Acesso Imediato via E-mail</h3>
-                    <p class="text-gray-600 leading-relaxed flex-grow">
-                        Sem espera e sem frete! Assim que o pagamento é confirmado pela Hotmart (em segundos no Pix ou cartão), você recebe o login e todo o material na sua caixa de entrada.
-                    </p>
-                    <div class="mt-6 pt-4 border-t border-gray-200 text-sm font-semibold text-leaf flex items-center gap-2">
-                        <i class="fa-solid fa-check-circle"></i> Entrega 100% digital e segura
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 5. BRINDES & BÔNUS EXCLUSIVOS              -->
-    <!-- ========================================== -->
-    <section class="py-16 sm:py-20 bg-forest text-white relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-72 h-72 bg-gold/10 rounded-full blur-3xl pointer-events-none"></div>
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="inline-flex items-center gap-2 bg-gold text-forest px-4 py-1 rounded-full text-xs font-extrabold uppercase tracking-wider mb-4">
-                    <i class="fa-solid fa-gift"></i> Presentes Exclusivos
-                </span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-4">
-                    Garantindo hoje, você leva <span class="text-gold italic">3 Brindes Gratuitos</span>
-                </h2>
-                <p class="text-gray-200 text-base sm:text-lg">
-                    Esses materiais complementares seriam vendidos separadamente, mas hoje saem de <strong>graça</strong> junto com a sua inscrição.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
-                <!-- Bonus 1 -->
-                <div class="bg-white/10 backdrop-blur-sm border border-gold/30 rounded-3xl p-7 flex flex-col">
-                    <div class="flex items-center justify-between mb-5">
-                        <span class="bg-gold text-forest text-xs font-extrabold uppercase px-3 py-1 rounded-full">Bônus 01</span>
-                        <span class="text-xs font-semibold text-gray-300 line-through">Valor: R$ 29,00</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-gold mb-3">Guia de Substituições Inteligentes</h3>
-                    <p class="text-gray-200 text-sm leading-relaxed flex-grow">
-                        Aprenda exatamente como substituir leite, ovos, manteiga e queijos em qualquer receita tradicional gastando muito pouco e mantendo a textura perfeita.
-                    </p>
-                    <p class="mt-5 text-sm font-bold text-emerald-300"><i class="fa-solid fa-check mr-1"></i> HOJE: GRÁTIS</p>
-                </div>
-
-                <!-- Bonus 2 -->
-                <div class="bg-white/10 backdrop-blur-sm border border-gold/30 rounded-3xl p-7 flex flex-col">
-                    <div class="flex items-center justify-between mb-5">
-                        <span class="bg-gold text-forest text-xs font-extrabold uppercase px-3 py-1 rounded-full">Bônus 02</span>
-                        <span class="text-xs font-semibold text-gray-300 line-through">Valor: R$ 27,00</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-gold mb-3">Lista de Compras Econômica & Planejamento</h3>
-                    <p class="text-gray-200 text-sm leading-relaxed flex-grow">
-                        Um modelo prático de planejamento semanal e lista de mercado para você nunca mais desperdiçar alimentos e economizar logo na primeira ida às compras.
-                    </p>
-                    <p class="mt-5 text-sm font-bold text-emerald-300"><i class="fa-solid fa-check mr-1"></i> HOJE: GRÁTIS</p>
-                </div>
-
-                <!-- Bonus 3 -->
-                <div class="bg-gradient-to-br from-leaf/90 to-forest border-2 border-gold rounded-3xl p-7 flex flex-col shadow-xl">
-                    <div class="flex items-center justify-between mb-5">
-                        <span class="bg-gold text-forest text-xs font-extrabold uppercase px-3 py-1 rounded-full">Bônus 03 • VIP</span>
-                        <span class="text-xs font-semibold text-gray-200 line-through">Valor: R$ 47,00</span>
-                    </div>
-                    <h3 class="font-serif text-2xl font-bold text-gold mb-3">Licença de Direitos de Revenda (PLR)</h3>
-                    <p class="text-gray-100 text-sm leading-relaxed flex-grow">
-                        Um bônus especial para quem deseja empreender: você recebe autorização para revender o e-book e ficar com <strong>100% do lucro</strong> em cada venda!
-                    </p>
-                    <p class="mt-5 text-sm font-bold text-emerald-300"><i class="fa-solid fa-check mr-1"></i> HOJE: GRÁTIS</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 6. DEPOIMENTOS COM FOTOS (PROVA SOCIAL)    -->
-    <!-- ========================================== -->
-    <section class="py-16 sm:py-20 bg-cream">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center max-w-3xl mx-auto mb-14">
-                <span class="text-leaf font-bold text-xs uppercase tracking-widest">Quem já comprou recomenda</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2 mb-4">
-                    Veja o que nossos alunos estão dizendo
-                </h2>
-                <p class="text-gray-600 text-base sm:text-lg">
-                    Milhares de pessoas já simplificaram sua rotina na cozinha com nossas apostilas e vídeo-aulas.
-                </p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                <!-- Testimonial 1 -->
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 flex flex-col">
-                    <div class="flex text-amber-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm leading-relaxed italic flex-grow">
-                        “Eu achava que comida vegana era muito cara e difícil. As vídeo-aulas são super claras e o guia de substituições salvou meu bolso no mercado!”
-                    </p>
-                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-gray-100">
-                        <img src="https://randomuser.me/api/portraits/women/44.jpg"
-                             alt="Foto de Camila Ferreira"
-                             onerror="this.src='https://placehold.co/100x100/2D6A4F/FFFFFF?text=CF'"
-                             class="w-12 h-12 rounded-full object-cover border-2 border-leafLight">
-                        <div>
-                            <p class="font-bold text-forest text-sm">Camila Ferreira</p>
-                            <p class="text-xs text-gray-500">Niterói, RJ</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 2 -->
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 flex flex-col">
-                    <div class="flex text-amber-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm leading-relaxed italic flex-grow">
-                        “Fiz o hambúrguer da apostila no final de semana e nem meu marido acreditou que não tinha carne! Chegou tudo na hora no meu e-mail.”
-                    </p>
-                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-gray-100">
-                        <img src="https://randomuser.me/api/portraits/women/68.jpg"
-                             alt="Foto de Juliana Almeida"
-                             onerror="this.src='https://placehold.co/100x100/2D6A4F/FFFFFF?text=JA'"
-                             class="w-12 h-12 rounded-full object-cover border-2 border-leafLight">
-                        <div>
-                            <p class="font-bold text-forest text-sm">Juliana Almeida</p>
-                            <p class="text-xs text-gray-500">Campinas, SP</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 3 -->
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 flex flex-col">
-                    <div class="flex text-amber-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm leading-relaxed italic flex-grow">
-                        “Tinha uma dúvida sobre o acesso e me atenderam super rápido pelo WhatsApp. Por R$ 27,00 esse curso em vídeo entrega muito mais do que promete!”
-                    </p>
-                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-gray-100">
-                        <img src="https://randomuser.me/api/portraits/men/32.jpg"
-                             alt="Foto de Rafael Mendes"
-                             onerror="this.src='https://placehold.co/100x100/2D6A4F/FFFFFF?text=RM'"
-                             class="w-12 h-12 rounded-full object-cover border-2 border-leafLight">
-                        <div>
-                            <p class="font-bold text-forest text-sm">Rafael Mendes</p>
-                            <p class="text-xs text-gray-500">Belo Horizonte, MG</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Testimonial 4 -->
-                <div class="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 flex flex-col">
-                    <div class="flex text-amber-400 text-sm mb-4">
-                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-                    </div>
-                    <p class="text-gray-700 text-sm leading-relaxed italic flex-grow">
-                        “Além de melhorar minha alimentação, aproveitei o bônus com direitos de revenda e já recuperei o investimento logo na primeira semana. Nota 10!”
-                    </p>
-                    <div class="flex items-center gap-3 mt-6 pt-4 border-t border-gray-100">
-                        <img src="https://randomuser.me/api/portraits/men/75.jpg"
-                             alt="Foto de Marcelo Costa"
-                             onerror="this.src='https://placehold.co/100x100/2D6A4F/FFFFFF?text=MC'"
-                             class="w-12 h-12 rounded-full object-cover border-2 border-leafLight">
-                        <div>
-                            <p class="font-bold text-forest text-sm">Marcelo Costa</p>
-                            <p class="text-xs text-gray-500">Curitiba, PR</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 7. OFERTA FINAL / BOX DE CHECKOUT          -->
-    <!-- ========================================== -->
-    <section id="oferta" class="py-16 sm:py-20 bg-white border-t border-gray-100">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-gradient-to-b from-forest to-[#133124] rounded-[2rem] p-8 sm:p-12 text-white shadow-2xl border-2 border-gold/50 relative overflow-hidden">
-                <div class="text-center mb-8">
-                    <span class="inline-block bg-gold/20 border border-gold/50 text-gold text-xs font-bold uppercase tracking-widest px-4 py-1.5 rounded-full mb-4">
-                        Oferta Especial • Última Oportunidade
-                    </span>
-                    <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mb-3">
-                        Recapitulação do Seu Pacote Completo
-                    </h2>
-                    <p class="text-gray-200 text-sm sm:text-base">
-                        Veja tudo o que você desbloqueia imediatamente ao finalizar sua inscrição:
-                    </p>
-                </div>
-
-                <!-- Checklist -->
-                <div class="bg-white/10 backdrop-blur-sm rounded-2xl p-6 sm:p-8 mb-8 border border-white/10">
-                    <ul class="space-y-4 text-sm sm:text-base">
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-gold text-lg mt-0.5"></i>
-                            <span><strong>Curso Alimentação Vegana em Vídeos Passo a Passo</strong> (Acesso Completo)</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-gold text-lg mt-0.5"></i>
-                            <span><strong>Apostilas Digitais Completas</strong> com +100 Receitas Práticas</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-gold text-lg mt-0.5"></i>
-                            <span><strong>Brinde 1:</strong> Guia de Substituições Inteligentes</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-gold text-lg mt-0.5"></i>
-                            <span><strong>Brinde 2:</strong> Lista de Compras Econômica & Planejamento Semanal</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-gold text-lg mt-0.5"></i>
-                            <span><strong>Brinde 3:</strong> Licença de Direitos de Revenda (PLR)</span>
-                        </li>
-                        <li class="flex items-start gap-3">
-                            <i class="fa-solid fa-circle-check text-gold text-lg mt-0.5"></i>
-                            <span><strong>Acesso Imediato via E-mail</strong> + Atualizações e Suporte via WhatsApp</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <!-- Price Anchor -->
-                <div class="text-center mb-8">
-                    <p class="text-gray-300 text-sm sm:text-base mb-1">
-                        Valor total de tudo isso: <span class="line-through text-red-300 font-semibold">R$ 147,00</span>
-                    </p>
-                    <p class="text-gold text-xs uppercase tracking-widest font-bold mb-2">Somente hoje por apenas:</p>
-                    <div class="flex items-baseline justify-center gap-1">
-                        <span class="text-2xl font-bold text-gold">R$</span>
-                        <span class="text-6xl sm:text-7xl font-extrabold text-white tracking-tight">27,00</span>
-                    </div>
-                    <p class="text-gray-300 text-xs sm:text-sm mt-2">
-                        Pagamento único à vista (Pix, Cartão de Crédito ou Boleto) • Sem mensalidades
-                    </p>
-                </div>
-
-                <!-- Big CTA -->
-                <div class="text-center">
-                    <a href="https://pay.hotmart.com/D86466018I" target="_blank" rel="noopener noreferrer"
-                       class="btn-cta-pulse w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-gold via-[#f2cf78] to-amberWarm text-forest font-extrabold text-base sm:text-xl px-10 py-5 rounded-2xl shadow-2xl hover:brightness-105 transition-all">
-                        <i class="fa-solid fa-lock"></i>
-                        <span>SIM! QUERO COMEÇAR AGORA</span>
-                    </a>
-                </div>
-
-                <p class="text-center text-xs text-gray-300 mt-5">
-                    <i class="fa-solid fa-shield-halved text-gold mr-1"></i> Ambiente 100% criptografado e processado pela <strong>Hotmart</strong>.
-                </p>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 8. GARANTIA INCONDICIONAL DE 7 DIAS        -->
-    <!-- ========================================== -->
-    <section class="py-14 bg-cream">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="bg-white rounded-3xl p-8 sm:p-10 shadow-sm border border-gold/40 flex flex-col sm:flex-row items-center gap-8 text-center sm:text-left">
-                <div class="flex-shrink-0 w-28 h-28 rounded-full bg-gradient-to-br from-gold to-amberWarm text-forest flex flex-col items-center justify-center shadow-lg border-4 border-cream">
-                    <span class="text-4xl font-extrabold leading-none">7</span>
-                    <span class="text-xs font-extrabold uppercase tracking-wider mt-1">Dias</span>
-                </div>
-                <div>
-                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-2">
-                        Risco Zero: Garantia Incondicional de 7 Dias
-                    </h3>
-                    <p class="text-gray-600 text-sm sm:text-base leading-relaxed">
-                        Você pode acessar o curso em vídeo, baixar as apostilas e testar as receitas por <strong>7 dias inteiros</strong>. Se por qualquer motivo você não gostar do conteúdo, basta solicitar o reembolso e devolvemos <strong>100% do seu dinheiro</strong> sem burocracia e sem perguntas.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 9. FAQ (PERGUNTAS FREQUENTES INTERATIVO)   -->
-    <!-- ========================================== -->
-    <section class="py-16 sm:py-20 bg-white border-t border-gray-100">
-        <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="text-center mb-12">
-                <span class="text-leaf font-bold text-xs uppercase tracking-widest">Tire suas dúvidas</span>
-                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-forest mt-2">
-                    Perguntas Frequentes
-                </h2>
-            </div>
-
-            <div class="space-y-4">
-                <!-- FAQ 1 -->
-                <div class="faq-item bg-cream rounded-2xl border border-gray-200/80 overflow-hidden active">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-forest">
-                        <span>Como vou receber o acesso ao produto?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon transition-transform duration-300 text-leaf"></i>
-                    </button>
-                    <div class="faq-content px-6 pb-5 text-gray-600 text-sm sm:text-base leading-relaxed">
-                        Imediatamente após a aprovação do pagamento (em poucos segundos via Pix ou Cartão de Crédito), a Hotmart envia automaticamente para o seu e-mail o link de acesso ao curso em vídeo, apostilas e brindes.
-                    </div>
-                </div>
-
-                <!-- FAQ 2 -->
-                <div class="faq-item bg-cream rounded-2xl border border-gray-200/80 overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-forest">
-                        <span>O curso é em vídeo ou apostila?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon transition-transform duration-300 text-leaf"></i>
-                    </button>
-                    <div class="faq-content px-6 pb-5 text-gray-600 text-sm sm:text-base leading-relaxed">
-                        Você recebe <strong>os dois!</strong> Além do Curso Alimentação Vegana em Vídeos Passo a Passo, você também ganha as apostilas digitais completas com +100 receitas e os 3 brindes exclusivos.
-                    </div>
-                </div>
-
-                <!-- FAQ 3 -->
-                <div class="faq-item bg-cream rounded-2xl border border-gray-200/80 overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-forest">
-                        <span>O pagamento é único mesmo? Tem mensalidade?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon transition-transform duration-300 text-leaf"></i>
-                    </button>
-                    <div class="faq-content px-6 pb-5 text-gray-600 text-sm sm:text-base leading-relaxed">
-                        Sim! O valor de <strong>R$ 27,00</strong> é pagamento único. Não existe nenhuma mensalidade, taxa escondida ou cobrança recorrente.
-                    </div>
-                </div>
-
-                <!-- FAQ 4 -->
-                <div class="faq-item bg-cream rounded-2xl border border-gray-200/80 overflow-hidden">
-                    <button type="button" class="faq-trigger w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-forest">
-                        <span>E se eu tiver dúvidas ou precisar de ajuda?</span>
-                        <i class="fa-solid fa-chevron-down faq-icon transition-transform duration-300 text-leaf"></i>
-                    </button>
-                    <div class="faq-content px-6 pb-5 text-gray-600 text-sm sm:text-base leading-relaxed">
-                        Você conta com nosso suporte direto pelo WhatsApp no número <strong>(22) 98805-4360</strong>. É só clicar no botão verde aqui na tela que nossa equipe te atende rapidamente!
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 10. SEÇÃO DE SUPORTE WHATSAPP              -->
-    <!-- ========================================== -->
-    <section class="py-12 bg-sage/60 border-t border-leaf/15">
-        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <h3 class="font-serif text-2xl sm:text-3xl font-bold text-forest mb-2">
-                Ainda ficou com alguma dúvida?
-            </h3>
-            <p class="text-gray-700 text-sm sm:text-base mb-6">
-                Fale diretamente com nosso suporte pelo WhatsApp: <strong>(22) 98805-4360</strong>
-            </p>
-            <a href="https://wa.me/5522988054360?text=Ol%C3%A1!%20Tenho%20d%C3%BAvidas%20sobre%20o%20Curso%20Alimenta%C3%A7%C3%A3o%20Vegana%20e%20as%20apostilas."
-               target="_blank" rel="noopener noreferrer"
-               class="inline-flex items-center gap-2.5 bg-[#25D366] hover:bg-[#1ebe5a] text-white font-bold px-7 py-3.5 rounded-full shadow-lg transition transform hover:-translate-y-0.5">
-                <i class="fa-brands fa-whatsapp text-xl"></i>
-                <span>Chamar no WhatsApp Agora</span>
-            </a>
-        </div>
-    </section>
-
-    <!-- ========================================== -->
-    <!-- 11. RODAPÉ PROFISSIONAL                    -->
-    <!-- ========================================== -->
-    <footer class="bg-[#122e22] text-gray-300 py-10 px-4 text-center text-xs sm:text-sm">
-        <div class="max-w-5xl mx-auto space-y-4">
-            <p class="font-serif text-lg text-gold font-bold">
-                Cozinha Vegana & Vegetariana Descomplicada
-            </p>
-            <p class="text-gray-400">
-                Suporte WhatsApp: <a href="https://wa.me/5522988054360" target="_blank" rel="noopener noreferrer" class="text-gold hover:underline">(22) 98805-4360</a>
-                &nbsp;|&nbsp;
-                <a href="https://pay.hotmart.com/D86466018I" target="_blank" rel="noopener noreferrer" class="text-gold hover:underline">Finalizar Compra Segura</a>
-            </p>
-            <p class="max-w-3xl mx-auto text-[11px] text-gray-400 leading-relaxed pt-4 border-t border-white/10">
-                Este produto é comercializado através da Hotmart. A plataforma não faz controle editorial prévio dos produtos comercializados, nem avalia a tecnicidade e experiência daqueles que os produzem. A existência de um produto e sua aquisição, através da plataforma, não podem ser consideradas como garantia de qualidade de conteúdo e resultado, em qualquer hipótese. Ao adquiri-lo, o comprador declara estar ciente dessas informações.
-            </p>
-            <p class="text-[11px] text-gray-500">
-                &copy; 2026 Cozinha Vegana & Vegetariana Descomplicada. Todos os direitos reservados.
-            </p>
-        </div>
-    </footer>
-
-    <!-- ========================================== -->
-    <!-- BOTÃO FLUTUANTE DE WHATSAPP                -->
-    <!-- ========================================== -->
-    <a href="https://wa.me/5522988054360?text=Ol%C3%A1!%20Tenho%20d%C3%BAvidas%20sobre%20o%20Curso%20Alimenta%C3%A7%C3%A3o%20Vegana%20e%20as%20apostilas."
-       target="_blank" rel="noopener noreferrer"
-       aria-label="Falar com suporte no WhatsApp"
-       class="fixed bottom-5 right-5 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#1ebe5a] text-white rounded-full shadow-2xl flex items-center justify-center text-3xl transition transform hover:scale-110">
-        <i class="fa-brands fa-whatsapp"></i>
-    </a>
-
-    <!-- JavaScript for Interactive FAQ Accordion -->
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const faqItems = document.querySelectorAll('.faq-item');
-            faqItems.forEach(item => {
-                const trigger = item.querySelector('.faq-trigger');
-                trigger.addEventListener('click', () => {
-                    const isActive = item.classList.contains('active');
-                    faqItems.forEach(other => other.classList.remove('active'));
-                    if (!isActive) {
-                        item.classList.add('active');
-                    }
-                });
-            });
-        });
-    </script>
+<section><div class="wrap"><div class="card" style="text-align:center">
+<h2>Garanta o seu acesso</h2>
+<p><span class="old">De R$ 97</span></p><p class="price">R$ 37</p><p class="small">à vista no Pix ou no cartão, conforme opções do checkout</p>
+<a class="cta" href="https://pay.hotmart.com/D86466018I">Quero as receitas agora →</a>
+<p class="small">Compra processada pela Hotmart. Garantia incondicional de 7 dias: se não for para você, peça o reembolso dentro do prazo pelos canais da Hotmart.</p>
+</div></div></section>
+<section class="faq"><div class="wrap"><h2>Perguntas frequentes</h2><details><summary>Preciso de ingredientes caros ou difíceis?</summary><p>Não. As receitas usam ingredientes comuns de mercado e feira, com guia de substituições para adaptar ao que você tem em casa.</p></details><details><summary>E a proteína, como fica?</summary><p>As receitas trabalham com feijões, lentilha, grão-de-bico, tofu e soja, e o bônus Checklist da Proteína Vegetal mostra fontes e combinações. Para orientação individual, procure nutricionista.</p></details><details><summary>Sou vegetariano, não vegano. Serve para mim?</summary><p>Serve. O material cobre receitas veganas e vegetarianas, e você adapta conforme sua alimentação.</p></details><details><summary>Como recebo o material?</summary><p>Após a confirmação do pagamento, a Hotmart libera o acesso ao curso e às apostilas no seu e-mail e na área de membros.</p></details><details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia incondicional pela Hotmart para pedir reembolso.</p></details><details><summary>O cardápio de 7 dias está incluído?</summary><p>Ele é um item opcional de R$ 9,90 oferecido no checkout, para quem quer a semana já montada com lista de compras.</p></details></div></section>
+<footer><div class="wrap"><p>Material educativo de receitas. Não substitui acompanhamento de nutricionista ou médico. Resultados de saúde variam e nenhuma receita garante emagrecimento ou cura.</p><p>© Diversos · Produto digital entregue pela Hotmart</p></div></footer>
+<div class="bar"><a href="https://pay.hotmart.com/D86466018I">Quero as receitas agora →</a></div>
 </body>
 </html>
